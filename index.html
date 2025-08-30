@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semaforo</title>
+  <style>
+    body {
+      text-align: center;  
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      margin-top: 50px;    
+      background-color:azure; 
+    }
+
+    #circulo {
+      width: 120px;
+      height: 120px;
+      background:green;
+      margin: auto; 
+      border-radius: 500px;
+    }
+
+    #texto {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 20px;
+      cursor: pointer;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+<center><h2>Semaforo</h2></center>  
+ <div id="circulo"></div>
+
+  <p id="texto">Avanza</p>
+ 
+  <button onclick="cambiar()">Siguiente</button>
+
+  <script> 
+    let estado = 0;
+
+    function cambiar() {
+      if (estado == 0) {
+        document.getElementById("circulo").style.background = "yellow";
+        document.getElementById("texto").innerHTML = "Precaucion";
+        estado = 1;
+      } else if (estado == 1) {
+        document.getElementById("circulo").style.background = "red";
+        document.getElementById("texto").innerHTML = "Alto";
+        estado = 2;
+      } else {
+        document.getElementById("circulo").style.background = "green";
+        document.getElementById("texto").innerHTML = "Avanza";
+        estado = 0;
+      }
+    }
+
+  </script
+</body>
+</html>
